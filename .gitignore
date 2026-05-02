@@ -1,0 +1,20 @@
+# Compilados
+*.class
+*.jar
+*.war
+
+# Pastas de Build
+bin/
+target/
+out/
+
+# Dados Locais
+*.dat
+
+# Configurações de IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
